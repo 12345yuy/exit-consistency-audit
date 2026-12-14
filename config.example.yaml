@@ -1,0 +1,16 @@
+# Example observation shape only (example values). Never commit real exit
+# addresses, regions, or session observations; keep the real file
+# (config.yaml / observation.local.json) out of version control.
+declared_offset_min: -300
+exit_offset_min: -300
+tolerance_min: 60
+declared_language: "en-US"
+exit_region: "US"
+region_languages:
+  US: ["en"]
+webrtc_addresses: ["203.0.113.10"]
+exit_address: "203.0.113.10"
+dns_resolver_region: "US"
+dns_resolver_is_local: false
+claimed_major: 120
+observed_major: 120
